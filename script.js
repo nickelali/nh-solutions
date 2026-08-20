@@ -96,4 +96,60 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // ---- Portfólio / Galeria ----
+  const galleryTrack = document.querySelector('.pf-gallery-track');
+  const btnPrev = document.querySelector('.pf-prev');
+  const btnNext = document.querySelector('.pf-next');
+  const dotsContainer = document.querySelector('.pf-dots');
+  const slides = document.querySelectorAll('.pf-slide');
+
+  if (galleryTrack && slides.length > 0) {
+    // Create dots
+    slides.forEach((_, index) => {
+      const dot = document.createElement('button');
+      dot.classList.add('pf-dot');
+      if (index === 0) dot.classList.add('is-active');
+      dot.setAttribute('aria-label', `Ir para a imagem ${index + 1}`);
+      dot.addEventListener('click', () => {
+        const slideWidth = slides[0].getBoundingClientRect().width;
+        // Also account for gap, gap is 16px (1rem usually)
+        const gap = 16;
+        galleryTrack.scrollTo({
+          left: (slideWidth + gap) * index,
+          behavior: 'smooth'
+        });
+      });
+      dotsContainer.appendChild(dot);
+    });
+
+    const dots = document.querySelectorAll('.pf-dot');
+
+    // Update dots on scroll
+    galleryTrack.addEventListener('scroll', () => {
+      const scrollPos = galleryTrack.scrollLeft;
+      const slideWidth = slides[0].getBoundingClientRect().width;
+      const gap = 16;
+      const activeIndex = Math.round(scrollPos / (slideWidth + gap));
+
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('is-active', index === activeIndex);
+      });
+    });
+
+    // Arrow buttons
+    if (btnPrev && btnNext) {
+      btnPrev.addEventListener('click', () => {
+        const slideWidth = slides[0].getBoundingClientRect().width;
+        const gap = 16;
+        galleryTrack.scrollBy({ left: -(slideWidth + gap), behavior: 'smooth' });
+      });
+
+      btnNext.addEventListener('click', () => {
+        const slideWidth = slides[0].getBoundingClientRect().width;
+        const gap = 16;
+        galleryTrack.scrollBy({ left: (slideWidth + gap), behavior: 'smooth' });
+      });
+    }
+  }
+
 });
