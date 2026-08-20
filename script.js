@@ -58,21 +58,39 @@ document.addEventListener('DOMContentLoaded', () => {
   const status = document.getElementById('form-status');
 
   if (form && status) {
+    // Detect which button was clicked
+    let chosenChannel = 'email';
+    form.querySelectorAll('button[name="channel"]').forEach((btn) => {
+      btn.addEventListener('click', () => { chosenChannel = btn.value; });
+    });
+
     form.addEventListener('submit', (event) => {
       event.preventDefault();
 
-      const nome = form.nome.value.trim();
-      const email = form.email.value.trim();
+      const nome     = form.nome.value.trim();
+      const contato  = form.email.value.trim();
       const mensagem = form.mensagem.value.trim();
 
-      if (!nome || !email || !mensagem) {
+      if (!nome || !contato || !mensagem) {
         status.textContent = 'Preencha todos os campos antes de enviar.';
         status.style.color = '#FF6B35';
         return;
       }
 
-      // Simulação de envio (substitua pela sua integração real)
-      status.textContent = `Obrigado, ${nome}! Recebi sua mensagem e respondo em breve pelo e-mail informado.`;
+      if (chosenChannel === 'email') {
+        const subject = encodeURIComponent(`Contato via site — ${nome}`);
+        const body    = encodeURIComponent(`Nome: ${nome}\nContato: ${contato}\n\nMensagem:\n${mensagem}\n\nPodemos conversar sobre meu projeto?`);
+        window.location.href = `mailto:contato.nhsolutions@gmail.com?subject=${subject}&body=${body}`;
+
+      } else if (chosenChannel === 'instagram') {
+        window.open('https://ig.me/m/nh.solutiions', '_blank');
+
+      } else if (chosenChannel === 'whatsapp') {
+        const text = encodeURIComponent(`Olá! Meu nome é ${nome} (${contato}).\n\n${mensagem}\n\nPodemos conversar sobre meu projeto?`);
+        window.open(`https://wa.me/5541988031014?text=${text}`, '_blank');
+      }
+
+      status.textContent = `Redirecionando, ${nome}! Você será levado ao canal escolhido para finalizar o envio.`;
       status.style.color = '#5EEAD4';
       form.reset();
     });
