@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NH Solutions — Sites e plataformas web</title>
+  <meta name="description"
+    content="NH Solutions desenvolve sites e plataformas web sob medida para empresas, do projeto ao lançamento.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- background blueprint grid -->
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="#topo" class="logo" aria-label="NH Solutions — página inicial">
+        <span class="logo-mark">NH</span>
+        <span class="logo-text">NH Solutions</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato" class="nav-cta">Fale comigo</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="topo">
+      <div class="wrap hero-row">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-tag">SP-01</span> NH Solutions · Desenvolvimento web</p>
+          <h1>Sites e plataformas construídos com projeto, não com improviso.</h1>
+          <p class="hero-sub">
+            Transformo a ideia do seu negócio em um site ou sistema web sólido — do primeiro
+            esboço ao lançamento — e continuo por perto depois que ele vai ao ar.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">Iniciar um projeto</a>
+            <a href="#como-funciona" class="btn btn-ghost">Ver como funciona</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <svg class="blueprint-svg" viewBox="0 0 640 500" role="img"
+            aria-label="Ilustração de um site sendo projetado em formato de esquema técnico">
+            <defs>
+              <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <circle cx="1.5" cy="1.5" r="1.5" fill="var(--blueprint-line)" opacity="0.35"></circle>
+              </pattern>
+            </defs>
+
+            <rect x="0" y="0" width="640" height="500" fill="url(#dotgrid)"></rect>
+
+            <!-- dimension line top -->
+            <g class="bp-dim" stroke="var(--cyan-glow)" stroke-width="1">
+              <line x1="70" y1="48" x2="570" y2="48" pathLength="1" class="draw d1"></line>
+              <line x1="70" y1="42" x2="70" y2="54" pathLength="1" class="draw d1"></line>
+              <line x1="570" y1="42" x2="570" y2="54" pathLength="1" class="draw d1"></line>
+            </g>
+            <text x="300" y="38" class="bp-label">1200&#160;px</text>
+
+            <!-- browser frame -->
+            <rect x="70" y="66" width="500" height="380" rx="10" fill="var(--navy-panel)" fill-opacity="0.55"
+              stroke="var(--blueprint-line)" stroke-width="1.5" pathLength="1" class="draw d2"></rect>
+
+            <!-- top bar -->
+            <line x1="70" y1="108" x2="570" y2="108" stroke="var(--blueprint-line)" stroke-width="1" pathLength="1"
+              class="draw d2"></line>
+            <circle cx="92" cy="87" r="5" fill="var(--signal-orange)" class="fade f3"></circle>
+            <circle cx="110" cy="87" r="5" fill="var(--cyan-glow)" class="fade f3"></circle>
+            <circle cx="128" cy="87" r="5" fill="var(--muted)" class="fade f3"></circle>
+            <rect x="160" y="80" width="260" height="14" rx="7" fill="none" stroke="var(--blueprint-line)"
+              stroke-width="1" pathLength="1" class="draw d3"></rect>
+
+            <!-- nav row -->
+            <rect x="92" y="126" width="70" height="10" rx="2" fill="var(--blueprint-line)" opacity="0.6"
+              class="fade f3"></rect>
+            <rect x="172" y="126" width="70" height="10" rx="2" fill="var(--blueprint-line)" opacity="0.6"
+              class="fade f3"></rect>
+            <rect x="252" y="126" width="70" height="10" rx="2" fill="var(--blueprint-line)" opacity="0.6"
+              class="fade f3"></rect>
+            <rect x="470" y="120" width="80" height="22" rx="5" fill="none" stroke="var(--signal-orange)"
+              stroke-width="1.5" pathLength="1" class="draw d4"></rect>
+
+            <!-- hero block -->
+            <rect x="92" y="160" width="458" height="90" rx="6" fill="none" stroke="var(--blueprint-line)"
+              stroke-width="1" pathLength="1" class="draw d4"></rect>
+            <line x1="112" y1="185" x2="300" y2="185" stroke="var(--cyan-glow)" stroke-width="2" pathLength="1"
+              class="draw d5"></line>
+            <line x1="112" y1="203" x2="360" y2="203" stroke="var(--blueprint-line)" stroke-width="1" pathLength="1"
+              class="draw d5"></line>
+            <rect x="112" y="220" width="110" height="18" rx="4" fill="var(--signal-orange)" opacity="0.85"
+              class="fade f6"></rect>
+
+            <!-- two columns -->
+            <rect x="92" y="268" width="220" height="150" rx="6" fill="none" stroke="var(--blueprint-line)"
+              stroke-width="1" pathLength="1" class="draw d6"></rect>
+            <rect x="330" y="268" width="220" height="150" rx="6" fill="none" stroke="var(--blueprint-line)"
+              stroke-width="1" pathLength="1" class="draw d6"></rect>
+            <line x1="112" y1="296" x2="270" y2="296" stroke="var(--blueprint-line)" stroke-width="1" opacity="0.7"
+              class="fade f7"></line>
+            <line x1="112" y1="314" x2="240" y2="314" stroke="var(--blueprint-line)" stroke-width="1" opacity="0.7"
+              class="fade f7"></line>
+            <line x1="350" y1="296" x2="508" y2="296" stroke="var(--blueprint-line)" stroke-width="1" opacity="0.7"
+              class="fade f7"></line>
+            <line x1="350" y1="314" x2="478" y2="314" stroke="var(--blueprint-line)" stroke-width="1" opacity="0.7"
+              class="fade f7"></line>
+
+            <!-- corner registration marks -->
+            <g class="fade f8" stroke="var(--cyan-glow)" stroke-width="1.2">
+              <path d="M70 66 h14 M70 66 v14"></path>
+              <path d="M570 66 h-14 M570 66 v14"></path>
+              <path d="M70 446 h14 M70 446 v-14"></path>
+              <path d="M570 446 h-14 M570 446 v-14"></path>
+            </g>
+
+            <!-- scan line -->
+            <rect class="scan-line" x="70" y="66" width="500" height="2" fill="var(--cyan-glow)" opacity="0.5"></rect>
+
+            <text x="300" y="480" class="bp-label">index.html · rev.03</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="services" id="servicos">
+      <div class="wrap">
+        <p class="section-eyebrow" data-reveal>Serviços</p>
+        <h2 data-reveal>O que eu construo</h2>
+
+        <div class="cards-grid">
+          <article class="card" data-reveal>
+            <p class="card-tag">WEB · 01</p>
+            <h3>Sites institucionais</h3>
+            <p>Presença online rápida, responsiva e fácil de manter — pensada para transformar
+              visitante em cliente, não só para existir.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <p class="card-tag">WEB · 02</p>
+            <h3>Plataformas web</h3>
+            <p>Sistemas sob medida: área do cliente, painel interno, marketplace ou qualquer
+              fluxo que o seu processo de negócio precisar.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <p class="card-tag">WEB · 03</p>
+            <h3>Landing pages</h3>
+            <p>Páginas focadas em uma única conversão, com copy, design e velocidade pensados
+              para a sua campanha.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <p class="card-tag">WEB · 04</p>
+            <h3>Manutenção &amp; evolução</h3>
+            <p>Acompanhamento contínuo depois do lançamento: ajustes, novas funcionalidades
+              e suporte quando você precisar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="process" id="como-funciona">
+      <div class="wrap">
+        <p class="section-eyebrow" data-reveal>Processo</p>
+        <h2 data-reveal>Como funciona um projeto comigo</h2>
+        <p class="section-sub" data-reveal>Seis etapas, sempre nessa ordem — cada uma só começa quando a anterior está
+          fechada.</p>
+
+        <ol class="timeline">
+          <li data-reveal>
+            <span class="tl-index">01</span>
+            <div class="tl-body">
+              <h3>Descoberta</h3>
+              <p>Entendo seu negócio, seu público e o problema real que o site ou sistema precisa resolver.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-index">02</span>
+            <div class="tl-body">
+              <h3>Projeto</h3>
+              <p>Estruturo telas e fluxo em um esquema (wireframe) antes de escrever qualquer linha de código.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-index">03</span>
+            <div class="tl-body">
+              <h3>Desenvolvimento</h3>
+              <p>Construo o site ou a plataforma com código próprio, pensando em performance e SEO desde o início.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-index">04</span>
+            <div class="tl-body">
+              <h3>Testes</h3>
+              <p>Reviso em diferentes telas e navegadores antes de qualquer entrega chegar até você.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-index">05</span>
+            <div class="tl-body">
+              <h3>Lançamento</h3>
+              <p>Coloco no ar com domínio, hospedagem e integrações configuradas — sem dor de cabeça pra você.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-index">06</span>
+            <div class="tl-body">
+              <h3>Suporte</h3>
+              <p>Fico disponível para ajustes, melhorias e dúvidas depois que o projeto já está no ar.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ DIFERENCIAIS ============ -->
+    <section class="specs" id="diferenciais">
+      <div class="wrap">
+        <p class="section-eyebrow" data-reveal>Diferenciais</p>
+        <h2 data-reveal>Por que trabalhar comigo</h2>
+
+        <div class="specs-grid">
+          <div class="spec-row" data-reveal>
+            <span class="spec-key">CÓDIGO</span>
+            <span class="spec-val">Feito sob medida para o seu projeto, sem templates genéricos.</span>
+          </div>
+          <div class="spec-row" data-reveal>
+            <span class="spec-key">CONTATO</span>
+            <span class="spec-val">Você fala direto comigo do início ao fim, sem intermediários.</span>
+          </div>
+          <div class="spec-row" data-reveal>
+            <span class="spec-key">ESCOPO</span>
+            <span class="spec-val">Prazo e entregas combinados por escrito antes de começar.</span>
+          </div>
+          <div class="spec-row" data-reveal>
+            <span class="spec-key">PERFORMANCE</span>
+            <span class="spec-val">Sites rápidos, responsivos e otimizados para os buscadores.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="contact" id="contato">
+      <div class="wrap contact-row">
+        <div class="contact-copy" data-reveal>
+          <p class="section-eyebrow">Contato</p>
+          <h2>Vamos tirar seu projeto do papel</h2>
+          <p class="section-sub">
+            Me conta um pouco sobre a sua empresa e o que você precisa. Eu respondo com os
+            próximos passos.
+          </p>
+          <ul class="contact-info">
+            <li><span>E-mail</span> contato@nhsolutions.com.br</li>
+            <li><span>WhatsApp</span> (00) 00000-0000</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" data-reveal novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="mensagem">Conte sobre o seu projeto</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Enviar mensagem</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="logo">
+        <span class="logo-mark">NH</span>
+        <span class="logo-text">NH Solutions</span>
+      </div>
+      <p>&copy; <span id="year"></span> NH Solutions. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
