@@ -386,6 +386,194 @@ section h2{
 .spec-val{ color: var(--paper); font-size: 1rem; }
 
 /* =========================================================
+   PRICING
+   ========================================================= */
+.pricing{ background: var(--navy-panel); border-top: 1px solid rgba(74,111,165,.3); border-bottom: 1px solid rgba(74,111,165,.3); }
+
+/* Reference table */
+.pricing-table-wrap{
+  margin-top: 44px;
+  overflow-x: auto;
+  border-radius: var(--radius);
+  border: 1px solid rgba(74,111,165,.4);
+}
+
+.pricing-table{
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .95rem;
+}
+
+.pricing-table thead{
+  background: rgba(74,111,165,.15);
+}
+
+.pricing-table th{
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--cyan-glow);
+  padding: 14px 20px;
+  text-align: left;
+  border-bottom: 1px solid rgba(74,111,165,.4);
+}
+
+.pricing-table td{
+  padding: 14px 20px;
+  color: var(--paper);
+  border-bottom: 1px solid rgba(74,111,165,.2);
+}
+
+.pricing-table tbody tr:last-child td{ border-bottom: none; }
+
+.pricing-table tbody tr{
+  transition: background .15s ease;
+}
+.pricing-table tbody tr:hover{
+  background: rgba(94,234,212,.05);
+}
+
+.pt-icon{ margin-right: 8px; }
+
+.pt-price{ color: var(--muted); white-space: nowrap; }
+.pt-price strong{ color: var(--signal-orange); font-weight: 600; }
+
+/* Packages grid */
+.packages-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+}
+
+.package{
+  position: relative;
+  background: var(--navy-deep);
+  border: 1px solid rgba(74,111,165,.4);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color .2s ease, transform .2s ease;
+}
+.package:hover{
+  border-color: var(--cyan-glow);
+  transform: translateY(-4px);
+}
+
+.package--highlight{
+  border-color: var(--signal-orange);
+  background: linear-gradient(160deg, rgba(255,107,53,.07) 0%, var(--navy-deep) 60%);
+}
+.package--highlight:hover{
+  border-color: var(--signal-orange);
+  filter: brightness(1.04);
+}
+
+.pkg-badge{
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--signal-orange);
+  color: var(--navy-deep);
+  font-family: var(--font-mono);
+  font-size: .7rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.pkg-tag{
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  color: var(--cyan-glow);
+  letter-spacing: .05em;
+  margin-bottom: 8px;
+}
+
+.pkg-name{
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--paper);
+  margin: 0 0 4px;
+  letter-spacing: .02em;
+}
+
+.pkg-price{
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--signal-orange);
+  line-height: 1;
+  margin: 10px 0 12px;
+}
+
+.pkg-plus{
+  font-size: 1.4rem;
+  vertical-align: super;
+}
+
+.pkg-desc{
+  font-size: .88rem;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+.pkg-header{ margin-bottom: 24px; }
+
+.pkg-features{
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  flex: 1;
+}
+
+.pkg-features li{
+  padding: 8px 0;
+  font-size: .92rem;
+  color: var(--paper);
+  border-bottom: 1px solid rgba(74,111,165,.2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pkg-features li::before{
+  content: "✓";
+  color: var(--cyan-glow);
+  font-weight: 700;
+  font-size: .8rem;
+  flex-shrink: 0;
+}
+
+.pkg-cta{ margin-top: auto; text-align: center; }
+
+/* Custom project banner */
+.custom-project{
+  margin-top: 56px;
+  border: 1px dashed rgba(74,111,165,.5);
+  border-radius: var(--radius);
+  padding: 40px 48px;
+  background: rgba(74,111,165,.06);
+  text-align: center;
+}
+
+.custom-inner h3{
+  font-size: 1.45rem;
+  color: var(--paper);
+  margin-bottom: .4em;
+}
+
+.custom-inner p{
+  max-width: 52ch;
+  margin: 0 auto 24px;
+}
+
+/* =========================================================
    CONTACT
    ========================================================= */
 .contact-row{
@@ -479,6 +667,8 @@ section h2{
   .hero-visual{ order: -1; }
   .cards-grid{ grid-template-columns: repeat(2, 1fr); }
   .contact-row{ grid-template-columns: 1fr; }
+  .packages-grid{ grid-template-columns: 1fr; }
+  .custom-project{ padding: 32px 24px; }
 }
 
 @media (max-width: 720px){
